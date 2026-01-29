@@ -142,6 +142,7 @@ justify-content: center;
 }
 
 .cards{
+    
 
             grid-row: 4/5;
     display: flex;
